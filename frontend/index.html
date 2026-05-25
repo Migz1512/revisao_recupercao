@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css//style.css">
+    <script src="cad.js"defer></script>
+    <title>Cadastrar Maquinário</title>
+</head>
+<body>
+    <h1>Cadastrar Maquinário</h1><br>
+    <form>
+        <label for="nome">Nome do Maquinário</label>
+        <input type="text" id="nome">
+        <label for="marca">Marca do Maquinário</label>
+        <input type="text" id="marca">
+        <select id="porte">
+            <option value="pequeno">Pequeno</option>
+            <option value="medio">Médio</option>
+            <option value="grande">Grande</option>
+        </select>
+        <label for="ano">Ano de fabricação do Maquinário</label>
+        <input type="text" id="ano">
+        <label for="precoCusto">Custo do Maquinário</label>
+        <input type="text" id="precoCusto">
+        <button id="btnCadastrar">Cadastrar</button>
+    </form>
+    <div id="resposta"></div>
+</body>
+</html>
